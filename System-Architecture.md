@@ -12,4 +12,3 @@ For the data tier various different Databases that work with [SQL] (https://en.w
 
 [[https://cdn.rawgit.com/eFaps/Utils/master/images/Architecture.svg|alt=Architecture|width=800px]]
 
-
