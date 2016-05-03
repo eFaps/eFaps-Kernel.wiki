@@ -9,3 +9,8 @@ The Standard User interface can be accessed by using one of the current Browsers
 
 ## Data tier
 For the data tier various different Databases that work with [SQL] (https://en.wikipedia.org/wiki/SQL) (SQL-92) can be used. Up to date MySQL, Derby, Oracle and PostgreSQL where used in different implementation. The use of [PostgreSQL](http://www.postgresql.org/) is highly recommended due to the reason that it is used mainly during development and provides the most used implementations.
+
+
+[[https://github.com/eFaps/Utils/blob/master/images/Architecture.svg|alt=Architecture]]
+
+
