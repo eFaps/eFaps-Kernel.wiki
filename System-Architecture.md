@@ -15,3 +15,19 @@ For the data tier various different Databases that work with [SQL] (https://en.w
 
 [[https://rawgit.com/eFaps/Utils/master/images/Architecture.svg|alt=Architecture|width=800px]]
 
+
+# Request Example
+This is just a very simple example how a sequence of request might by running through the different levels.
+
+1. A User asks "Get all Invoices and show their document number and total" by interacting with a Browser
+2. The kernel retrieves the request and translates it in the language for the database to get the objects
+3. The database returns the list of objects
+4. Kernel validates the access to the returned objects by request access rights from the database
+5. Database returns access rights for objects
+6. Kernel caches access rights
+7. Kernel requests object information based on the access rights from database
+8. Database returns object information
+9. Kernel sends information to Userinterface
+
+Due to the use of the Caching mechanism the response time to  a second request containing a similar User question can be reduced strongly.
+
